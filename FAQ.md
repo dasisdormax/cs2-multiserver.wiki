@@ -1,3 +1,26 @@
+# How do I get help?
+
+CS2-Multiserver is an administration tool for a niche use case, so there aren't easy guides to follow or lots of people to ask.
+
+It is required that users
+
+- have some networking, game server and/or linux administration knowledge
+- read the FAQ, manual and error messages
+- are comfortable experimenting with settings
+- try troubleshooting themselves
+
+When asking questions or opening issues, remember that CS2-Multiserver is free software, created by unpaid volunteers in their free time, so ...
+
+- Be respectful and patient
+- Do not ask irrelevant questions (for example about linux or networking in general)
+- Include all information you can that might be relevant
+  - steps to reproduce
+  - modifications you made or configuration specific to your case
+  - command line output
+  - log files (please remove credentials before posting them)
+
+If you have the knowledge and capacity, please also help with issues from others, add to the documentation, or write guides.
+
 Note that this FAQ is incomplete and work in progress.
 
 ---
@@ -34,28 +57,6 @@ Please see the section "[Getting Started](https://github.com/dasisdormax/cs2-mul
 If you are limited on disk space, it is okay to occasionally delete the log and tmp files.
 
 
-## How do I get help?
-
-CS2-Multiserver is an administration tool for a niche use case, so there aren't easy guides to follow or lots of people to ask.
-
-It is required that users
-
-- have some networking, game server and/or linux administration knowledge
-- read the manual and error messages
-- are comfortable experimenting with settings
-- try troubleshooting themselves
-
-When asking questions or opening issues, remember that CS2-Multiserver is free software, created by unpaid volunteers in their free time, so ...
-
-- Be respectful and patient
-- Do not ask irrelevant questions (for example about linux or networking in general)
-- Include all information you can that might be relevant
-  - steps to reproduce
-  - modifications you made or configuration specific to your case
-  - command line output
-  - log files (please remove credentials before posting them)
-
-If you have the knowledge and capacity, please also help with issues from others, add to the documentation, or write guides.
 
 ---
 
