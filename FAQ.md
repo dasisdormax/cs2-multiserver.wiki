@@ -95,8 +95,25 @@ Yes. During `cs2-server setup`, when you are asked to select the base installati
 
 ## How can I set server variables?
 
+For many cvars, there are corresponding configuration variables in **presets**, **server.conf** and **gotv.conf**.
+
+For those that are not covered, you can add extra cvars in **server.conf** with `AUTOEXEC_CUSTOM`, such as
+
+~~~
+AUTOEXEC_CUSTOM=(
+"mp_autokick 0"
+"mp_autoteambalance 0"
+"mp_freezetime 0"
+"sv_airaccelerate 400"
+"exec load-match.cfg"
+)
+~~~
+
+These are executed directly on server start. Currently, there is not a way to override the game mode settings. If you know how to do it, please share it in the discussion at <https://github.com/dasisdormax/cs2-multiserver/discussions/28>.
+
 
 ## How do I change the command line arguments?
+
 
 
 
@@ -106,6 +123,7 @@ Yes. During `cs2-server setup`, when you are asked to select the base installati
 
 # Troubleshooting
 
+
 ## General tips and tricks
 
 - Check for error messages
@@ -114,14 +132,25 @@ Yes. During `cs2-server setup`, when you are asked to select the base installati
 - Take note of any warnings displayed by cs2-multiserver
 - Enable script debugging mode with `export MSM_DEBUG=1`
 
+
 ## I cannot connect to my server
+
 
 ## I can connect to my server, but other people cannot
 
+
 ## My server has bad performance or unusually high CPU usage
+
+
+
+---
+
+
 
 # Development
 
+
 ## How are the source files organized?
+
 
 ## How do I navigate the code?
