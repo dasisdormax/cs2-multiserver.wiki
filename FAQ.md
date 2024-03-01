@@ -23,6 +23,8 @@ If you have the knowledge and capacity, please also help with issues from others
 
 Note that this FAQ is incomplete and work in progress.
 
+
+
 ---
 
 
@@ -67,8 +69,18 @@ If you are limited on disk space, it is okay to occasionally delete the log and 
 
 ## What do I need to set for each instance?
 
+For each instance, edit **~/msm.d/cs2/cfg/inst-myinstance/server.conf** and edit the `__PORT__` variable. Each instance must use its own port, and the server will not launch if the port is already in use. Recommended values are 27015 (default), 27115, 27215, ...
+
 
 ## How do I select a different map or game mode?
+
+The game mode is set by choosing a `PRESET`. Presets are just reusable configuration files, located at **~/msm.d/cs2/cfg/presets**. Some presets are included, but if they do not match your needs, you can edit them or create new ones.
+
+Choose a preset when launching a server with `PRESET=deathmatch cs2-server @myinstance start`, or set the default preset per instance by editing `__PRESET__` in **server.conf**.
+
+The available maps on a server are determined by the `__MAPGROUP__` of the preset. On starting the server, the first entry of `__MAPS__` is loaded first. You can override them on the command line using `MAPGROUP=mg_casualsigma MAP=de_ancient cs2-server @myinstance start`.
+
+If you want to host workshop maps, create a collection and specify the `WORKSHOP_COLLECTION_ID`.
 
 
 ## How do I delete an instance?
@@ -76,7 +88,7 @@ If you are limited on disk space, it is okay to occasionally delete the log and 
 Just delete the instance folder (**~/msm.d/cs2/inst-...**).
 
 
-## Can I run CS2-Multiserver with my existing CS2 installatin?
+## Can I run CS2-Multiserver with my existing CS2 installation?
 
 Yes. During `cs2-server setup`, when you are asked to select the base installation directory, paste or enter the path to your existing CS2 installation and you are good to go.
 
@@ -85,6 +97,12 @@ Yes. During `cs2-server setup`, when you are asked to select the base installati
 
 
 ## How do I change the command line arguments?
+
+
+
+---
+
+
 
 # Troubleshooting
 
