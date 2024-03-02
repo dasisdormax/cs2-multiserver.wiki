@@ -114,14 +114,15 @@ These are executed directly on server start. Currently, there is not a way to ov
 
 In contrast to many other tools, the command line arguments are not provided by the user, but generated from the configuration options. The following table shows some common arguments and the respective configuration variables:
 
-Command line argument             | Configuration variable.          | Comments
-----------------------------------|----------------------------------|---------
-`-ip 123.45.67.89`                | `IP=123.45.67.89`                |
-`-port 27215`                     | `PORT=27215`                     |
-`-maxplayers 12`                  | `MAXPLAYERS=12`                  |
-`-authkey 1234abcd...`            | `APIKEY=1234abcd...`             |
-`+sv_setsteamaccount 5678abcd...` | `GSLT=5678abcd...`               | see [Discussion #26](https://github.com/dasisdormax/cs2-multiserver/discussions/26)
-`+host_workshop_collection 789`   | `WORKSHOP_COLLECTION_ID=789`     |
+Command line argument             | Configuration variable.          | File        | Comments
+----------------------------------|----------------------------------|-------------|---------
+`-ip 123.45.67.89`                | `IP=123.45.67.89`                | server.conf |
+`-port 27215`                     | `PORT=27215`                     | server.conf |
+`-maxplayers 12`                  | `MAXPLAYERS=12`                  | preset      |
+`-authkey 1234abcd...`            | `APIKEY=1234abcd...`             | -           |
+`+sv_setsteamaccount 5678abcd...` | `GSLT=5678abcd...`               | server.conf | see [Discussion #26](https://github.com/dasisdormax/cs2-multiserver/discussions/26)
+`+tv_enable 1`                    | `TV_ENABLE=1`                    | gotv.conf   | 
+`+host_workshop_collection 789`   | `WORKSHOP_COLLECTION_ID=789`     | preset      |
 
 If you are used to running console commands or setting cvars through the command line (prefixed with a plus-sign, for example `+exec myconfig.cfg`), please use `AUTOEXEC_CUSTOM` instead. Please also see the previous sections [How do I select a different map or game mode?](https://github.com/dasisdormax/cs2-multiserver/wiki/FAQ/_edit#how-do-i-select-a-different-map-or-game-mode) and [How can I set server variables?](#how-can-i-set-server-variables) of this FAQ.
 
