@@ -21,8 +21,6 @@ When asking questions or opening issues, remember that CS2-Multiserver is free s
 
 If you have the knowledge and capacity, please also help with issues from others, add to the documentation, or write guides.
 
-Note that this FAQ is incomplete and work in progress.
-
 
 
 ---
@@ -146,7 +144,7 @@ If it is still necessary to add some new command line argument, please open an i
 - Take note of any warnings displayed by cs2-multiserver
 - Enable script debugging mode with `export MSM_DEBUG=1`
 
-
+<!--
 ## I cannot connect to my server
 
 
@@ -168,3 +166,4 @@ If it is still necessary to add some new command line argument, please open an i
 
 
 ## How do I navigate the code?
+-->
