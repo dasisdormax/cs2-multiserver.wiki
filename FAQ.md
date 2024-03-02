@@ -105,11 +105,11 @@ AUTOEXEC_CUSTOM=(
 "mp_autoteambalance 0"
 "mp_freezetime 0"
 "sv_airaccelerate 400"
-"exec load-match.cfg"
+"exec myconfig.cfg"
 )
 ~~~
 
-These are executed directly on server start. Currently, there is not a way to override the game mode settings. If you know how to do it, please share it in the discussion at <https://github.com/dasisdormax/cs2-multiserver/discussions/28>.
+These are executed directly on server start. Currently, there is not a way to override the game mode settings. If you know how to do it, please share it in [Discussion #28](https://github.com/dasisdormax/cs2-multiserver/discussions/28).
 
 
 ## How do I change the command line arguments?
@@ -122,10 +122,10 @@ Command line argument             | Configuration variable.          | Comments
 `-port 27215`                     | `PORT=27215`                     |
 `-maxplayers 12`                  | `MAXPLAYERS=12`                  |
 `-authkey 1234abcd...`            | `APIKEY=1234abcd...`             |
-`+sv_setsteamaccount 5678abcd...` | `GSLT=5678abcd...`               | see Discussion #26
+`+sv_setsteamaccount 5678abcd...` | `GSLT=5678abcd...`               | see [Discussion #26](https://github.com/dasisdormax/cs2-multiserver/discussions/26)
 `+host_workshop_collection 789`   | `WORKSHOP_COLLECTION_ID=789`     |
 
-If you are used to running console commands or setting cvars through the command line (prefixed with a plus-sign, for example `+exec myconfig.cfg`), please use `AUTOEXEC_CUSTOM` instead, as described in the previous section.
+If you are used to running console commands or setting cvars through the command line (prefixed with a plus-sign, for example `+exec myconfig.cfg`), please use `AUTOEXEC_CUSTOM` instead. Please also see the previous sections [How do I select a different map or game mode?](https://github.com/dasisdormax/cs2-multiserver/wiki/FAQ/_edit#how-do-i-select-a-different-map-or-game-mode) and [How can I set server variables?](#how-can-i-set-server-variables) of this FAQ.
 
 If it is still necessary to add some new command line argument, please open an issue with the details and it can be added to the list.
 
