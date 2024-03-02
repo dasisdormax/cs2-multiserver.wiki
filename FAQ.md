@@ -114,6 +114,20 @@ These are executed directly on server start. Currently, there is not a way to ov
 
 ## How do I change the command line arguments?
 
+In contrast to many other tools, the command line arguments are not provided by the user, but generated from the configuration options. The following table shows some common arguments and the respective configuration variables:
+
+Command line argument             | Configuration variable.          | Comments
+----------------------------------|----------------------------------|---------
+`-ip 123.45.67.89`                | `IP=123.45.67.89`                |
+`-port 27215`                     | `PORT=27215`                     |
+`-maxplayers 12`                  | `MAXPLAYERS=12`                  |
+`-authkey 1234abcd...`            | `APIKEY=1234abcd...`             |
+`+sv_setsteamaccount 5678abcd...` | `GSLT=5678abcd...`               | see Discussion #26
+`+host_workshop_collection 789`   | `WORKSHOP_COLLECTION_ID=789`     |
+
+If you are used to running console commands or setting cvars through the command line (prefixed with a plus-sign, for example `+exec myconfig.cfg`), please use `AUTOEXEC_CUSTOM` instead, as described in the previous section.
+
+If it is still necessary to add some new command line argument, please open an issue with the details and it can be added to the list.
 
 
 
