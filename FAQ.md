@@ -119,7 +119,7 @@ Command line argument             | Configuration variable.          | File     
 `-ip 123.45.67.89`                | `IP=123.45.67.89`                | server.conf |
 `-port 27215`                     | `PORT=27215`                     | server.conf |
 `-maxplayers 12`                  | `MAXPLAYERS=12`                  | preset      |
-`-authkey 1234abcd...`            | `APIKEY=1234abcd...`             | -           |
+`-authkey 1234abcd...`            | `APIKEY=1234abcd...`             | -           | see [Discussion #44](https://github.com/dasisdormax/cs2-multiserver/discussions/44)
 `+sv_setsteamaccount 5678abcd...` | `GSLT=5678abcd...`               | server.conf | see [Discussion #26](https://github.com/dasisdormax/cs2-multiserver/discussions/26)
 `+tv_enable 1`                    | `TV_ENABLE=1`                    | gotv.conf   | 
 `+host_workshop_collection 789`   | `WORKSHOP_COLLECTION_ID=789`     | preset      |
